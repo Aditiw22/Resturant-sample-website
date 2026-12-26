@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aditya-websites
+    runtime: static
+    buildCommand: echo ready
+    staticPublishPath: .
